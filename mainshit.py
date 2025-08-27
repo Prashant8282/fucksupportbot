@@ -3,7 +3,7 @@ from telethon import TelegramClient, events
 # ===== Replace these =====
 API_ID = 29568441   # Use your own API ID from https://my.telegram.org
 API_HASH = "b32ec0fb66d22da6f77d355fbace4f2a"  # Use your own API hash
-BOT_TOKEN = "8296029448:AAGBEIsUyFerlpkyM-G0XjnYfkJw4jd8gko"
+BOT_TOKEN = "8448856746:AAHqoxzNgfrwSMlKiFLHpmnCbXyN6dj-LYM"
 
 WELCOME_MSG = (
     "Hi 👋, welcome to *KustX Support*!\n\n"
